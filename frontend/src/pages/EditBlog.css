@@ -1,0 +1,838 @@
+
+/* =========================================
+   IMPERIAL DYNASTY JOURNAL
+   EDIT BLOG PAGE - COMPLETE CSS
+========================================= */
+
+.editor-page {
+    min-height: 100vh;
+    width: 100%;
+    background: #081321;
+    color: #f5f0e6;
+    font-family: "DM Sans", sans-serif;
+    overflow-x: hidden;
+    padding: 0 5%;
+    box-sizing: border-box;
+}
+
+.editor-page * {
+    box-sizing: border-box;
+}
+
+/* HEADER */
+
+.editor-header {
+    width: 100%;
+    min-height: 85px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid rgba(201, 170, 111, 0.2);
+    gap: 20px;
+}
+
+.editor-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #c9aa6f;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+}
+
+.editor-brand svg {
+    color: #c9aa6f;
+}
+
+.back-to-journal {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    color: #d5c5a4;
+    text-decoration: none;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.back-to-journal:hover {
+    color: #d6b56f;
+}
+
+/* MAIN LAYOUT */
+
+.editor-layout {
+    width: 100%;
+    max-width: 1350px;
+    margin: 0 auto;
+    padding: 55px 0 90px;
+}
+
+/* INTRO */
+
+.editor-intro {
+    width: 100%;
+    text-align: center;
+    margin: 0 auto 50px;
+}
+
+.editor-eyebrow {
+    display: inline-block;
+    color: #c9aa6f;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 4px;
+    margin-bottom: 17px;
+}
+
+.editor-intro h1 {
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: clamp(42px, 5vw, 68px);
+    font-weight: 500;
+    line-height: 1.1;
+    margin: 0 0 15px;
+    color: #f5f0e6;
+}
+
+.editor-intro p {
+    max-width: 650px;
+    margin: 0 auto;
+    color: #a9b1bd;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* =========================================
+   MAIN TWO-COLUMN FORM
+========================================= */
+
+.editor-form {
+    width: 100%;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 340px;
+    align-items: start;
+    gap: 30px;
+    margin: 0 auto;
+}
+
+.editor-main {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    padding: 32px;
+    background: #101d2c;
+    border: 1px solid rgba(201, 170, 111, 0.2);
+    border-radius: 3px;
+}
+
+/* SECTION HEADING */
+
+.editor-section-heading {
+    display: block;
+    width: 100%;
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid rgba(201, 170, 111, 0.2);
+}
+
+.editor-section-heading h2 {
+    margin: 0 0 8px;
+    color: #f3ead8;
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: 29px;
+    font-weight: 500;
+}
+
+.editor-section-heading p {
+    margin: 0;
+    color: #9ba6b4;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+/* =========================================
+   STORY FIELDS
+========================================= */
+
+.editor-field {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    min-width: 0;
+    gap: 10px;
+    margin-bottom: 28px;
+}
+
+.editor-field label {
+    display: block;
+    color: #c9aa6f;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.editor-field input {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    height: 55px;
+    padding: 0 16px;
+    background: #091625;
+    border: 1px solid rgba(201, 170, 111, 0.3);
+    border-radius: 2px;
+    color: #f5f0e6;
+    outline: none;
+    font-family: "DM Sans", sans-serif;
+    font-size: 14px;
+    transition: border-color 0.25s;
+}
+
+.editor-field input:focus {
+    border-color: #c9aa6f;
+}
+
+.editor-field input::placeholder {
+    color: #738092;
+}
+
+.editor-input-info {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+    color: #84909e;
+    font-size: 11px;
+}
+
+/* =========================================
+   RICH TEXT EDITOR
+========================================= */
+
+.editor-content-wrapper {
+    width: 100%;
+    min-width: 0;
+}
+
+.editor-toolbar {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 6px;
+    padding: 11px;
+    background: #091625;
+    border: 1px solid rgba(201, 170, 111, 0.25);
+    border-bottom: none;
+}
+
+.editor-toolbar button {
+    flex: 0 0 38px;
+    width: 38px;
+    height: 36px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: transparent;
+    border: 1px solid transparent;
+    color: #c9aa6f;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+.editor-toolbar button:hover {
+    background: #c9aa6f;
+    color: #081321;
+}
+
+.toolbar-divider {
+    width: 1px;
+    height: 25px;
+    background: rgba(201, 170, 111, 0.3);
+    margin: 0 5px;
+}
+
+.rich-editor {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    min-height: 430px;
+    padding: 24px;
+    background: #0b1726;
+    border: 1px solid rgba(201, 170, 111, 0.25);
+    color: #e9e6df;
+    font-family: "DM Sans", sans-serif;
+    font-size: 15px;
+    line-height: 1.9;
+    outline: none;
+    overflow-wrap: break-word;
+    word-break: normal;
+}
+
+.rich-editor:focus {
+    border-color: #c9aa6f;
+}
+
+.rich-editor:empty::before {
+    content: attr(data-placeholder);
+    color: #758295;
+    pointer-events: none;
+}
+
+.rich-editor h2 {
+    color: #e5c78e;
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: 28px;
+}
+
+.rich-editor blockquote {
+    margin: 20px 0;
+    padding: 12px 20px;
+    border-left: 3px solid #c9aa6f;
+    background: rgba(201, 170, 111, 0.07);
+    color: #cbbd9e;
+}
+
+.rich-editor ul,
+.rich-editor ol {
+    padding-left: 25px;
+}
+
+.editor-help {
+    display: block;
+    margin-top: 9px;
+    color: #85909d;
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+/* =========================================
+   RIGHT SIDEBAR
+========================================= */
+
+.editor-panel {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    min-width: 0;
+    gap: 22px;
+    padding: 25px;
+    background: #101d2c;
+    border: 1px solid rgba(201, 170, 111, 0.25);
+    border-radius: 3px;
+}
+
+.editor-panel-section {
+    width: 100%;
+    min-width: 0;
+    padding-bottom: 20px;
+    border-bottom: 1px solid rgba(201, 170, 111, 0.15);
+}
+
+.editor-panel-heading {
+    margin: 0 0 17px;
+    color: #f1e7d5;
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: 23px;
+    font-weight: 500;
+}
+
+.editor-panel-section label:not(.cover-upload-label) {
+    display: block;
+    margin-bottom: 10px;
+    color: #c9aa6f;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+
+/* SIDEBAR INPUTS */
+
+.editor-panel input:not([type="file"]),
+.editor-panel select {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    height: 48px;
+    padding: 0 12px;
+    background: #091625;
+    border: 1px solid rgba(201, 170, 111, 0.28);
+    border-radius: 2px;
+    color: #f5f0e6;
+    outline: none;
+    font-family: "DM Sans", sans-serif;
+    font-size: 12px;
+}
+
+.editor-panel input:focus,
+.editor-panel select:focus {
+    border-color: #c9aa6f;
+}
+
+.editor-panel select {
+    cursor: pointer;
+}
+
+.editor-panel select option {
+    background: #101d2c;
+    color: #f5f0e6;
+}
+
+/* =========================================
+   COVER IMAGE
+========================================= */
+
+.cover-upload-label {
+    display: block;
+    width: 100%;
+    cursor: pointer;
+}
+
+.cover-empty {
+    width: 100%;
+    min-height: 165px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 15px;
+    border: 1px dashed rgba(201, 170, 111, 0.4);
+    color: #9ba6b4;
+    font-size: 12px;
+    text-align: center;
+    transition: 0.25s;
+}
+
+.cover-empty:hover {
+    background: rgba(201, 170, 111, 0.07);
+    border-color: #c9aa6f;
+}
+
+.cover-empty svg {
+    color: #c9aa6f;
+}
+
+.cover-empty small {
+    color: #758295;
+    font-size: 10px;
+}
+
+.cover-preview {
+    position: relative;
+    display: block;
+    width: 100%;
+    height: 210px;
+    margin: 0;
+    overflow: hidden;
+    border: 1px solid rgba(201, 170, 111, 0.3);
+}
+
+.cover-preview img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.cover-remove {
+    position: absolute;
+    top: 9px;
+    right: 9px;
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(8, 19, 33, 0.9);
+    border: 1px solid rgba(201, 170, 111, 0.5);
+    color: #f5f0e6;
+    cursor: pointer;
+}
+
+.cover-remove:hover {
+    background: #a84444;
+    color: white;
+}
+
+/* =========================================
+   READING INFO
+========================================= */
+
+.editor-reading-info {
+    width: 100%;
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 13px;
+    background: rgba(201, 170, 111, 0.07);
+    color: #b9ad98;
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+.editor-reading-info svg {
+    flex-shrink: 0;
+    color: #c9aa6f;
+}
+
+/* =========================================
+   ACTION BUTTONS
+========================================= */
+
+.editor-actions {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.editor-save-button,
+.editor-draft-button {
+    width: 100%;
+    min-height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 12px 15px;
+    font-family: "DM Sans", sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+.editor-save-button {
+    background: #c9aa6f;
+    border: 1px solid #c9aa6f;
+    color: #081321;
+}
+
+.editor-save-button:hover {
+    background: #dfc28a;
+    border-color: #dfc28a;
+}
+
+.editor-draft-button {
+    background: transparent;
+    border: 1px solid rgba(201, 170, 111, 0.5);
+    color: #d7bb84;
+}
+
+.editor-draft-button:hover {
+    background: rgba(201, 170, 111, 0.1);
+}
+
+.editor-save-button:disabled,
+.editor-draft-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.editor-save-note {
+    margin: 0;
+    color: #85909d;
+    font-size: 10px;
+    line-height: 1.7;
+    text-align: center;
+}
+
+/* =========================================
+   SUCCESS AND ERROR
+========================================= */
+
+.editor-error,
+.editor-success {
+    width: 100%;
+    margin: 0 0 25px;
+    padding: 15px 18px;
+    border-radius: 2px;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.editor-error {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    background: rgba(168, 68, 68, 0.12);
+    border: 1px solid rgba(190, 75, 75, 0.4);
+    color: #e58b8b;
+}
+
+.editor-error button {
+    display: flex;
+    background: transparent;
+    border: none;
+    color: #e58b8b;
+    cursor: pointer;
+}
+
+.editor-success {
+    background: rgba(70, 145, 100, 0.12);
+    border: 1px solid rgba(70, 145, 100, 0.4);
+    color: #8fd1a5;
+}
+
+/* =========================================
+   LOADING
+========================================= */
+
+.editor-loading {
+    min-height: 70vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    background: #081321;
+    color: #a9b1bd;
+}
+
+.editor-loading svg {
+    color: #c9aa6f;
+}
+
+.loading-spinner {
+    animation: editorSpin 1s linear infinite;
+}
+
+@keyframes editorSpin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* =========================================
+   RESPONSIVE - TABLET
+========================================= */
+
+@media (max-width: 1050px) {
+    .editor-form {
+        grid-template-columns: minmax(0, 1fr) 300px;
+        gap: 20px;
+    }
+
+    .editor-main {
+        padding: 25px;
+    }
+
+    .editor-panel {
+        padding: 20px;
+    }
+}
+
+/* =========================================
+   RESPONSIVE - MOBILE
+========================================= */
+
+@media (max-width: 760px) {
+    .editor-page {
+        padding: 0 5%;
+    }
+
+    .editor-header {
+        min-height: 75px;
+    }
+
+    .editor-brand {
+        font-size: 11px;
+        letter-spacing: 1px;
+    }
+
+    .back-to-journal {
+        font-size: 11px;
+    }
+
+    .editor-layout {
+        padding: 40px 0 60px;
+    }
+
+    .editor-intro {
+        margin-bottom: 35px;
+    }
+
+    .editor-intro h1 {
+        font-size: 43px;
+    }
+
+    .editor-form {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 22px;
+    }
+
+    .editor-main {
+        padding: 22px;
+    }
+
+    .editor-panel {
+        padding: 22px;
+    }
+
+    .rich-editor {
+        min-height: 350px;
+        padding: 18px;
+    }
+}
+
+@media (max-width: 420px) {
+    .editor-brand {
+        font-size: 9px;
+    }
+
+    .editor-brand svg {
+        width: 19px;
+    }
+
+    .back-to-journal {
+        font-size: 10px;
+    }
+
+    .editor-intro h1 {
+        font-size: 36px;
+    }
+
+    .editor-main,
+    .editor-panel {
+        padding: 16px;
+    }
+
+    .editor-title-input {
+        font-size: 19px;
+    }
+}
+
+/* =========================================
+   EDIT BLOG - LAYOUT WIDTH FIX
+   Add this at the VERY END of EditBlog.css
+========================================= */
+
+.editor-page {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    min-height: 100vh;
+    overflow-x: hidden !important;
+}
+
+.editor-layout {
+    display: block !important;
+    width: 100% !important;
+    max-width: 1350px !important;
+    margin: 0 auto !important;
+}
+
+.editor-intro {
+    width: 100% !important;
+    text-align: center !important;
+}
+
+.editor-form {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) 340px !important;
+    align-items: start !important;
+    gap: 30px !important;
+    width: 100% !important;
+    max-width: 1350px !important;
+    margin: 0 auto !important;
+}
+
+.editor-form > .editor-main {
+    display: block !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: none !important;
+    padding: 35px !important;
+}
+
+.editor-form > .editor-panel {
+    display: flex !important;
+    flex-direction: column !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: none !important;
+    gap: 22px !important;
+    padding: 25px !important;
+}
+
+.editor-field,
+.editor-content-wrapper {
+    display: block !important;
+    width: 100% !important;
+    min-width: 0 !important;
+}
+
+.editor-field input,
+.editor-field textarea {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+}
+
+.editor-toolbar {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    width: 100% !important;
+}
+
+.rich-editor {
+    display: block !important;
+    width: 100% !important;
+    min-height: 430px !important;
+}
+
+.editor-panel-section {
+    display: block !important;
+    width: 100% !important;
+}
+
+.editor-panel-section input,
+.editor-panel-section select {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+}
+
+.cover-preview,
+.cover-empty,
+.cover-upload-label {
+    width: 100% !important;
+}
+
+.cover-preview img {
+    display: block !important;
+    width: 100% !important;
+    max-height: 250px !important;
+    object-fit: cover !important;
+}
+
+.editor-actions {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 12px !important;
+    width: 100% !important;
+}
+
+.editor-save-button,
+.editor-draft-button {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 100% !important;
+    min-height: 50px !important;
+}
+
+@media (max-width: 760px) {
+    .editor-form {
+        grid-template-columns: minmax(0, 1fr) !important;
+    }
+
+    .editor-form > .editor-main,
+    .editor-form > .editor-panel {
+        width: 100% !important;
+        padding: 20px !important;
+    }
+}
