@@ -17,8 +17,8 @@ import {
 } from "lucide-react";
 import "./BlogDetails.css";
 
-const API_URL = "http://localhost:5000/api";
-const SERVER_URL = "http://localhost:5000";
+const API_URL = "https://imperial-dynasty-journal.onrender.com/api";
+const SERVER_URL = "https://imperial-dynasty-journal.onrender.com";
 
 function BlogDetails() {
   const { id } = useParams();

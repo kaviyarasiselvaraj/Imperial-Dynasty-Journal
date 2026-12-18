@@ -123,7 +123,7 @@ function CreateBlog() {
         formData.append("coverImage", coverImage);
       }
 
-      const response = await fetch("http://localhost:5000/api/blogs", {
+      const response = await fetch("https://imperial-dynasty-journal.onrender.com/api/blogs", {
         method: "POST",
         headers: {
           Authorization: `Bearer ${token}`,

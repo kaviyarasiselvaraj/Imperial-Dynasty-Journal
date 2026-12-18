@@ -18,8 +18,8 @@ import {
 } from "lucide-react";
 import "./MyStories.css";
 
-const API = "http://localhost:5000/api/blogs";
-const BACKEND = "http://localhost:5000";
+const API = "https://imperial-dynasty-journal.onrender.com/api/blogs";
+const BACKEND = "https://imperial-dynasty-journal.onrender.com";
 
 function MyStories() {
     const navigate = useNavigate();

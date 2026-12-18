@@ -22,8 +22,8 @@ import {
 
 import "./EditBlog.css";
 
-const API = "http://localhost:5000/api/blogs";
-const SERVER = "http://localhost:5000";
+const API = "https://imperial-dynasty-journal.onrender.com/api/blogs";
+const SERVER = "https://imperial-dynasty-journal.onrender.com";
 
 const categories = [
   "Technology",

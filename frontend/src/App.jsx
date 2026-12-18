@@ -26,8 +26,8 @@ import EditBlog from "./pages/EditBlog";
 
 import "./App.css";
 
-const API_URL = "http://localhost:5000/api/blogs";
-const BACKEND_URL = "http://localhost:5000";
+const API_URL = "https://imperial-dynasty-journal.onrender.com/api/blogs";
+const BACKEND_URL = "https://imperial-dynasty-journal.onrender.com";
 
 const categories = [
   "All",
